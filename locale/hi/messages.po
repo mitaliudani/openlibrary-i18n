@@ -600,7 +600,7 @@ msgstr "नया संस्करण रिकॉर्ड बनाया �
 
 #: messages.html
 msgid "Created new work record."
-msgstr "नया कार्य रिकॉर्ड बनाया गया।"
+msgstr "नया कृति रिकॉर्ड बनाया गया।"
 
 #: messages.html
 msgid "Added new book."
@@ -754,7 +754,7 @@ msgstr "इस विषय के लिए टैग बनाएं"
 
 #: subjects.html
 msgid "See all works"
-msgstr "सभी काम देखें"
+msgstr "सभी कृतियाँ देखें"
 
 #: merge/authors.html publishers/view.html.jinja subjects.html type/author/view.html
 #, python-format
@@ -1212,32 +1212,32 @@ msgstr "डाक डाउनलोड करें"
 
 #: account/loan_actions.html
 msgid "Return via<br/>Adobe Digital Editions"
-msgstr "Adobe Digital Editions के ज़रिए वापसी<br/>"
+msgstr "किताब लौटाएँ:<br/>Adobe Digital Editions से"
 
 #: account/loans.html
 #, python-format
 msgid "Active Loan (%(count)d)"
 msgid_plural "Active Loans (%(count)d)"
-msgstr[0] "सक्रिय ऋण (%(count)d)"
-msgstr[1] "सक्रिय ऋण (%(count)d)"
+msgstr[0] "मौजूदा उधार (%(count)d)"
+msgstr[1] "मौजूदा उधार (%(count)d)"
 
 #: account/loans.html
 #, python-format
 msgid "%(libraries)s could not be reached, so any loans there are not shown."
 msgid_plural "These libraries could not be reached, so any loans there are not shown: %(libraries)s."
-msgstr[0] "%(libraries)s से संपर्क नहीं हो सका, इसलिए वहां के ऋण नहीं दिखाए जा रहे हैं।"
-msgstr[1] "इन पुस्तकालयों से संपर्क नहीं हो सका, इसलिए वहां के ऋण नहीं दिखाए जा रहे हैं: %(libraries)s।"
+msgstr[0] "%(libraries)s से संपर्क नहीं हो सका, इसलिए वहाँ से उधार ली गई किताबें नहीं दिखाई जा रही हैं।"
+msgstr[1] "इन पुस्तकालयों से संपर्क नहीं हो सका, इसलिए वहाँ से उधार ली गई किताबें नहीं दिखाई जा रही हैं: %(libraries)s।"
 
 #: account/loans.html
 #, python-format
 msgid "%(libraries)s needs reconnecting before its loans can be shown. Borrowing a book from it again will restore the connection."
 msgid_plural "These libraries need reconnecting before their loans can be shown: %(libraries)s. Borrowing a book from one again will restore the connection."
-msgstr[0] "%(libraries)s के ऋण दिखाने से पहले इसे फिर से कनेक्ट करना होगा। इससे दोबारा किताब उधार लेने पर कनेक्शन बहाल हो जाएगा।"
-msgstr[1] "इन पुस्तकालयों के ऋण दिखाने से पहले इन्हें फिर से कनेक्ट करना होगा: %(libraries)s। किसी एक से दोबारा किताब उधार लेने पर कनेक्शन बहाल हो जाएगा।"
+msgstr[0] "%(libraries)s से उधार ली गई किताबें दिखाने से पहले इसे फिर से कनेक्ट करना होगा। इससे दोबारा किताब उधार लेने पर कनेक्शन बहाल हो जाएगा।"
+msgstr[1] "इन पुस्तकालयों से उधार ली गई किताबें दिखाने से पहले इन्हें फिर से कनेक्ट करना होगा: %(libraries)s। किसी एक से दोबारा किताब उधार लेने पर कनेक्शन बहाल हो जाएगा।"
 
 #: account/loans.html
 msgid "You've not checked out any books at this moment."
-msgstr "आपने इस समय कोई किताब नहीं देखी है।"
+msgstr "इस समय आपने कोई किताब उधार नहीं ली है।"
 
 #: account/loans.html stats/readinglog.html.jinja
 msgid "Book"
@@ -1245,7 +1245,7 @@ msgstr "पुस्तक"
 
 #: account/loans.html
 msgid "Loan actions"
-msgstr "लोन से जुड़ी कार्रवाइयाँ"
+msgstr "उधार से जुड़े विकल्प"
 
 #: account/loans.html
 #, python-format
@@ -1317,11 +1317,11 @@ msgstr "वेटिंग लिस्ट छोड़ दें?"
 
 #: account/loans.html
 msgid "Loan History"
-msgstr "लोन का इतिहास"
+msgstr "उधार का इतिहास"
 
 #: account/loans.html
 msgid "No loans found in your borrow history."
-msgstr "आपके उधार इतिहास में कोई ऋण नहीं मिला।"
+msgstr "आपके उधार इतिहास में कोई किताब नहीं मिली।"
 
 #: account/loans.html
 msgid "<a href=\"/search\">Search for a book</a> to borrow."
@@ -1348,7 +1348,7 @@ msgstr "पढ़ना छोड़ दिया"
 
 #: account/mybooks.html account/sidebar.html.jinja openlibrary/plugins/upstream/account.py
 msgid "Loans & History"
-msgstr "ऋण और इतिहास"
+msgstr "उधार और इतिहास"
 
 #: account/mybooks.html.jinja
 msgid "Bring your books with you…"
@@ -1381,7 +1381,7 @@ msgstr "%(title)s के एक संस्करण के लिए मेर
 
 #: account/notes.html lists/export_as_html.html type/work/editions.html
 msgid "Publish date unknown"
-msgstr "प्रकाशित करने की तारीख अज्ञात है"
+msgstr "प्रकाशन तिथि अज्ञात"
 
 #: account/notes.html books/edition-sort.html lists/export_as_html.html type/work/editions.html
 msgid "Publisher unknown"
@@ -1483,7 +1483,7 @@ msgstr "सेफ़ मोड उन पुस्तक कवरों को 
 #: account/reading_log.html
 #, python-format
 msgid "Books %(username)s is reading"
-msgstr "किताबें %(username)s पढ़ रही हैं"
+msgstr "%(username)s की अभी पढ़ी जा रही किताबें"
 
 #: account/reading_log.html
 #, python-format
@@ -1493,7 +1493,7 @@ msgstr "%(username)s %(total)d किताबें पढ़ रहा है�
 #: account/reading_log.html
 #, python-format
 msgid "Books %(username)s wants to read"
-msgstr "किताबें %(username)s पढ़ना चाहता है"
+msgstr "वे किताबें जो %(username)s को पढ़नी हैं"
 
 #: account/reading_log.html
 #, python-format
@@ -1523,7 +1523,7 @@ msgstr "%(username)s ने %(year)d में %(total)d पुस्तके�
 #: account/reading_log.html
 #, python-format
 msgid "Books %(username)s has read"
-msgstr "पुस्तकें %(username)s ने पढ़ी हैं"
+msgstr "%(username)s की पढ़ी हुई किताबें"
 
 #: account/reading_log.html
 #, python-format
@@ -1605,15 +1605,15 @@ msgstr "सबसे ज़्यादा पढ़े जाने वाल�
 
 #: account/readinglog_stats.html
 msgid "Works by Author Sex"
-msgstr "लेखक के लिंग के आधार पर काम"
+msgstr "लेखक के लिंग के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Author Country of Citizenship"
-msgstr "लेखक द्वारा काम करता है नागरिकता का देश"
+msgstr "लेखक की नागरिकता के देश के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Author Country of Birth"
-msgstr "लेखक के जन्म के देश के अनुसार काम करता है"
+msgstr "लेखक के जन्म के देश के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Demographic statistics powered by <a href=\"https://www.wikidata.org/\">Wikidata</a>. Here's a <a id=\"wd-query-sample\" href=\"\">sample</a> of the query used. <br />Improve these stats by adding the Wikidata author identifier following <a href=\"https://openlibrary.org/help/faq/editing.en#author-identifiers-purpose\">these instructions</a>."
@@ -1621,39 +1621,39 @@ msgstr "<a href=\"https://www.wikidata.org/\">Wikidata</a> द्वारा �
 
 #: account/readinglog_stats.html
 msgid "Work Stats"
-msgstr "कार्य आँकड़े"
+msgstr "कृतियों के आँकड़े"
 
 #: account/readinglog_stats.html
 msgid "Works by Decade Published"
-msgstr "दशक के अनुसार प्रकाशित रचनाएं"
+msgstr "प्रकाशन के दशक के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Century Published"
-msgstr "शताब्दी के अनुसार प्रकाशित रचनाएं"
+msgstr "प्रकाशन की शताब्दी के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Subject"
-msgstr "विषय के आधार पर काम"
+msgstr "विषय के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by People"
-msgstr "लोगों द्वारा किए गए काम"
+msgstr "व्यक्तियों के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Places"
-msgstr "जगहों के हिसाब से पेशे में हैं"
+msgstr "स्थानों के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Works by Time Period"
-msgstr "समय अवधि के हिसाब से काम करता है"
+msgstr "समय अवधि के अनुसार कृतियाँ"
 
 #: account/readinglog_stats.html
 msgid "Click on a bar to see matching works"
-msgstr "मेल खाने वाले कामों को देखने के लिए बार पर क्लिक करें"
+msgstr "मेल खाने वाली कृतियाँ देखने के लिए बार पर क्लिक करें"
 
 #: account/readinglog_stats.html
 msgid "Matching works"
-msgstr "मेल खाने वाले काम"
+msgstr "मेल खाने वाली कृतियाँ"
 
 #: account/sidebar.html.jinja
 #, python-format
@@ -1784,11 +1784,11 @@ msgstr "वर्ष"
 
 #: account/view.html.jinja
 msgid "Your book notes are private and cannot be viewed by other patrons."
-msgstr "आपके बुक नोट निजी होते हैं और उन्हें दूसरे सब्सक्राइबर नहीं देख सकते."
+msgstr "आपके बुक नोट निजी हैं और दूसरे सदस्य उन्हें नहीं देख सकते।"
 
 #: account/view.html.jinja
 msgid "Your book reviews will be shared anonymously with other patrons."
-msgstr "आपकी बुक समीक्षाओं को अन्य सब्सक्राइबर्स के साथ गुमनाम रूप से शेयर किया जाएगा."
+msgstr "आपकी पुस्तक समीक्षाएँ दूसरे सदस्यों के साथ आपका नाम बताए बिना साझा की जाएँगी।"
 
 #: account/email/forgot-ia.html.jinja
 msgid "Forgot Your Internet Archive Email?"
@@ -2183,7 +2183,7 @@ msgstr "समीक्षा करने वाले उपयोगकर्
 
 #: admin/index.html
 msgid "Patrons Following"
-msgstr "सदस्य अनुसरण कर रहे हैं"
+msgstr "फ़ॉलो करने वाले सदस्य"
 
 #: admin/index.html
 msgid "Notes Created"
@@ -2243,18 +2243,18 @@ msgstr "ePub"
 
 #: admin/loans_table.html
 msgid "No current loans."
-msgstr "कोई वर्तमान ऋण नहीं।"
+msgstr "अभी कोई किताब उधार पर नहीं है।"
 
 #: admin/loans_table.html
 #, python-format
 msgid "%d Current Loan"
 msgid_plural "%d Current Loans"
-msgstr[0] "%d वर्तमान ऋण"
-msgstr[1] "%d वर्तमान ऋण"
+msgstr[0] "%d मौजूदा उधार"
+msgstr[1] "%d मौजूदा उधार"
 
 #: admin/loans_table.html
 msgid "Loan Expires"
-msgstr "लोन की समय सीमा खत्म हो रही है"
+msgstr "उधार समाप्त होने का समय"
 
 #: RecentChanges.html admin/ip/view.html admin/loans_table.html admin/people/edits.html recentchanges/render.html recentchanges/render.html.jinja recentchanges/updated_records.html
 msgid "What"
@@ -2883,7 +2883,7 @@ msgstr "अकाउंट को अनाम करें"
 
 #: admin/people/view.html type/user/view.html
 msgid "Loans"
-msgstr "ऋण"
+msgstr "उधार"
 
 #: admin/people/view.html
 msgid "Account not activated yet."
@@ -2891,7 +2891,7 @@ msgstr "खाता अभी तक सक्रिय नहीं हुआ 
 
 #: admin/people/view.html
 msgid "Waiting Loans"
-msgstr "प्रतीक्षारत ऋण"
+msgstr "प्रतीक्षारत उधार"
 
 #: admin/people/view.html
 #, python-format
@@ -2905,7 +2905,7 @@ msgstr "लेखक खोजें"
 #: authors/index.html.jinja search/authors.html.jinja
 #, python-format
 msgid "about %(subjects)s"
-msgstr "about %(subjects)s"
+msgstr "%(subjects)s के बारे में"
 
 #: authors/index.html.jinja autocomplete-items.js search/authors.html.jinja
 #, python-format
@@ -2991,7 +2991,7 @@ msgstr "MOBI"
 
 #: book_providers/ia_download_options.html
 msgid "Download open DAISY from Internet Archive (print-disabled format)"
-msgstr "इंटरनेट आर्काइव से डेज़ी डाउनलोड करें (प्रिंट - अक्षम प्रारूप)"
+msgstr "इंटरनेट आर्काइव से ओपन DAISY डाउनलोड करें (छपी सामग्री न पढ़ पाने वाले लोगों के लिए)"
 
 #: book_providers/ia_download_options.html type/list/embed.html
 msgid "DAISY"
@@ -3343,15 +3343,15 @@ msgstr[1] "%(count)d लोग प्रतीक्षा में हैं"
 
 #: books/custom_carousel_card.html.jinja
 msgid "Return via ADE"
-msgstr "ADE के माध्यम से वापस करें"
+msgstr "ADE से लौटाएँ"
 
 #: books/custom_carousel_card.html.jinja
 msgid "Loan Expired"
-msgstr "ऋण की समय-सीमा समाप्त"
+msgstr "उधार की अवधि समाप्त"
 
 #: ReturnForm.html.jinja books/custom_carousel_card.html.jinja
 msgid "Return book"
-msgstr "रिटर्न बुक"
+msgstr "किताब लौटाएँ"
 
 #: books/daisy.html lit/OlShelfActions.js
 msgid "Back"
@@ -3459,7 +3459,7 @@ msgstr "इस रेकॉर्ड को मिटाएँ?"
 
 #: books/edit.html
 msgid "Work Details"
-msgstr "काम का ब्यौरा"
+msgstr "कृति का विवरण"
 
 #: books/edit.html
 msgid "Unknown publisher edition"
@@ -3467,7 +3467,7 @@ msgstr "अज्ञात प्रकाशक संस्करण"
 
 #: books/edit.html
 msgid "This Work"
-msgstr "यह कार्य"
+msgstr "यह कृति"
 
 #: books/edit.html
 msgid "You can search by author name (like <em>j k rowling</em>) or by Open Library ID (like <a href=\"/authors/OL23919A\" target=\"_blank\" rel=\"noopener noreferrer\"><em>OL23919A</em></a>)."
@@ -3530,7 +3530,7 @@ msgstr "%(title)s :%(subtitle)s"
 #: books/edition-sort.html
 #, python-format
 msgid "Publish date unknown, %(publisher)s"
-msgstr "प्रकाशित करने की तारीख अज्ञात, %(publisher)s"
+msgstr "प्रकाशन तिथि अज्ञात, %(publisher)s"
 
 #: books/edition-sort.html type/work/editions.html
 #, python-format
@@ -3580,7 +3580,7 @@ msgstr "शैलियाँ"
 
 #: books/edit/about.html
 msgid "Pick any that fit. Genres are only specified for fiction books at this time."
-msgstr "जो भी उपयुक्त हों उन्हें चुनें। फिलहाल शैलियाँ केवल काल्पनिक किताबों के लिए निर्दिष्ट की जाती हैं।"
+msgstr "जो भी उपयुक्त हों उन्हें चुनें। फिलहाल शैलियाँ केवल कथा-साहित्य (फ़िक्शन) की किताबों के लिए निर्दिष्ट की जाती हैं।"
 
 #: books/edit/about.html
 msgid "Subject keywords?"
@@ -3624,7 +3624,7 @@ msgstr "इस भाषा को हटाएँ"
 
 #: books/edit/edition.html
 msgid "Remove this work"
-msgstr "इस काम को हटाएँ"
+msgstr "इस कृति को हटाएँ"
 
 #: books/edit/edition.html
 msgid "This Edition"
@@ -3660,7 +3660,7 @@ msgstr "सभी संस्करणों पर लागू होता �
 
 #: books/edit/edition.html
 msgid "Edit in Work Details"
-msgstr "कार्य विवरण में संपादित करें"
+msgstr "कृति के विवरण में संपादित करें"
 
 #: books/edit/edition.html
 msgid "Publishing Info"
@@ -3768,7 +3768,7 @@ msgstr "इस संस्करण का विवरण"
 
 #: books/edit/edition.html
 msgid "Only if it's different from the work's description"
-msgstr "केवल अगर यह कार्य के विवरण से अलग है"
+msgstr "केवल तभी जब यह कृति के विवरण से अलग हो"
 
 #: books/edit/edition.html type/edition/view.html type/work/view.html
 msgid "Table of Contents"
@@ -3800,7 +3800,7 @@ msgstr "क्या यह किसी अन्य शीर्षक से 
 
 #: books/edit/edition.html
 msgid "Use this field if the title is different on the cover or spine. If the edition is a collection or anthology, you may also add the individual titles of each work here."
-msgstr "अगर कवर या रीढ़ की हड्डी पर शीर्षक अलग है, तो इस फ़ील्ड का इस्तेमाल करें। यदि संस्करण एक संग्रह या संकलन है, तो आप यहां प्रत्येक कार्य के व्यक्तिगत शीर्षक भी जोड़ सकते हैं।"
+msgstr "अगर कवर या किताब की पीठ (स्पाइन) पर शीर्षक अलग है, तो इस फ़ील्ड का इस्तेमाल करें। यदि संस्करण एक संग्रह या संकलन है, तो आप यहाँ हर कृति का अलग शीर्षक भी जोड़ सकते हैं।"
 
 #: books/edit/edition.html
 msgid "For example: <i>Eaters of the Dead</i> is an alternate title for <i><a href=\"/books/OL24923038M\">The 13th Warrior</a></i>."
@@ -3808,11 +3808,11 @@ msgstr "उदाहरण: <i>Eaters of the Dead</i>, <i><a href=\"/books/OL249
 
 #: books/edit/edition.html
 msgid "What work is this an edition of?"
-msgstr "यह किस काम का संस्करण है?"
+msgstr "यह किस कृति का संस्करण है?"
 
 #: books/edit/edition.html
 msgid "Sometimes editions can be associated with the wrong work. You can correct that here."
-msgstr "कभी - कभी संस्करणों को गलत काम से जोड़ा जा सकता है। आप इसे यहाँ ठीक कर सकते हैं।"
+msgstr "कभी-कभी संस्करण गलत कृति से जुड़ जाते हैं। आप इसे यहाँ ठीक कर सकते हैं।"
 
 #: books/edit/edition.html
 msgid "You can search by title or by Open Library ID (like <a href=\"/works/OL262757W\" target=\"_blank\" rel=\"noopener noreferrer\"><em>OL262757W</em></a>)."
@@ -3840,7 +3840,7 @@ msgstr "क्या आप इस संस्करण के लिए कि
 
 #: books/edit/edition.html
 msgid "Like, ISBN?"
-msgstr "पसंद है, ISBN?"
+msgstr "जैसे, ISBN?"
 
 #: LibraryExplorer/components/LibraryToolbar.vue books/edit/edition.html type/edition/view.html type/work/view.html
 msgid "Classifications"
@@ -3852,7 +3852,7 @@ msgstr "क्या आप इस संस्करण के किसी व
 
 #: books/edit/edition.html
 msgid "Like, Dewey Decimal?"
-msgstr "Like, Dewey Decimal?"
+msgstr "जैसे, ड्यूई दशमलव वर्गीकरण?"
 
 #: books/edit/edition.html
 msgid "Select one of many..."
@@ -3968,7 +3968,7 @@ msgstr "यह फ़ील्ड मनमानी कुंजी स्व�
 
 #: books/edit/excerpts.html
 msgid "If there are particular (short) passages you feel represent the book well, please feel free to transcribe them here."
-msgstr "यदि कुछ विशेष (छोटे) अंश हैं जो आपको लगता है कि पुस्तक का प्रतिनिधित्व अच्छी तरह से करते हैं, तो कृपया उन्हें यहाँ अनुवाद करने में संकोच न करें।"
+msgstr "यदि आपको लगता है कि कुछ विशेष (छोटे) अंश इस पुस्तक को अच्छी तरह दर्शाते हैं, तो उन्हें यहाँ ज्यों का त्यों लिखने में संकोच न करें।"
 
 #: books/edit/excerpts.html
 msgid "Page number?"
@@ -4065,11 +4065,11 @@ msgstr "ओपन लाइब्रेरी"
 #: borrow/provider_popup_result.html.jinja
 #, python-format
 msgid "Your loan is due %(due)s."
-msgstr "आपका ऋण %(due)s को देय है।"
+msgstr "आपको यह किताब %(due)s को लौटानी है।"
 
 #: borrow/provider_popup_result.html.jinja
 msgid "Your loan has been created."
-msgstr "आपका ऋण बनाया जा चुका है।"
+msgstr "किताब आपको उधार दे दी गई है।"
 
 #: borrow/provider_popup_result.html.jinja
 msgid "Read it now"
@@ -4819,12 +4819,12 @@ msgstr "हमें %(author)s की फ़ोटो चाहिए"
 
 #: covers/book_cover.html
 msgid "Pull up a bigger book cover"
-msgstr "एक बड़ा बुक कवर तैयार करें"
+msgstr "किताब का बड़ा कवर देखें"
 
 #: covers/book_cover.html covers/book_cover_small.html
 #, python-format
 msgid "Cover of: %(title)s by %(authors)s"
-msgstr "%(authors)s द्वारा :%(title)s का कवर"
+msgstr "कवर: %(title)s, लेखक: %(authors)s"
 
 #: covers/book_cover_small.html
 #, python-format
@@ -5001,11 +5001,11 @@ msgstr "हाल ही में उधार ली गई"
 
 #: home/member.html.jinja
 msgid "Loans and Holds"
-msgstr "ऋण और आरक्षण"
+msgstr "उधार और आरक्षण"
 
 #: home/member.html.jinja
 msgid "Your Loans"
-msgstr "आपकी उधारी"
+msgstr "आपकी उधार ली गई किताबें"
 
 #: LoanStatus.html.jinja home/member.html.jinja
 msgid "Checked Out"
@@ -5013,11 +5013,11 @@ msgstr "चेक आउट किया गया"
 
 #: home/member.html.jinja
 msgid "Your loans"
-msgstr "आपके ऋण"
+msgstr "आपकी उधार ली गई किताबें"
 
 #: home/member.html.jinja
 msgid "See All Loans"
-msgstr "सभी ऋण देखें"
+msgstr "उधार ली गई सभी किताबें देखें"
 
 #: home/member.html.jinja
 msgid "Ready to Read Now"
@@ -5059,7 +5059,7 @@ msgstr "मुफ़्त लाइब्रेरी की किताबे
 
 #: home/welcome.html.jinja
 msgid "Millions of books available through Controlled Digital Lending"
-msgstr "नियंत्रित डिजिटल ऋण के माध्यम से लाखों किताबें उपलब्ध हैं"
+msgstr "कंट्रोल्ड डिजिटल लेंडिंग (नियंत्रित डिजिटल उधार) के ज़रिए लाखों किताबें उपलब्ध हैं"
 
 #: home/welcome.html.jinja
 msgid "Set a Yearly Reading Goal"
@@ -5111,7 +5111,7 @@ msgstr "आपके फ़ीडबैक से हमें इन कार�
 
 #: languages/index.html.jinja
 msgid "The number of works in each language isn't available right now."
-msgstr "प्रत्येक भाषा में कामों की संख्या अभी उपलब्ध नहीं है।"
+msgstr "हर भाषा में कृतियों की संख्या अभी उपलब्ध नहीं है।"
 
 #: ile/utils/SelectionManager/SelectionManager.js languages/index.html.jinja openlibrary/contribute/manage.py
 #, python-format
@@ -5271,8 +5271,8 @@ msgstr[1] "यह संस्करण <strong>%(count)s सूचियों<
 #, python-format
 msgid "This work is on <strong>%(count)s list</strong>."
 msgid_plural "This work is on <strong>%(count)s lists</strong>."
-msgstr[0] "यह कार्य <strong>%(count)s सूची</strong> में है।"
-msgstr[1] "यह कार्य <strong>%(count)s सूचियों</strong> में है।"
+msgstr[0] "यह कृति <strong>%(count)s सूची</strong> में है।"
+msgstr[1] "यह कृति <strong>%(count)s सूचियों</strong> में है।"
 
 #: lists/header.html
 #, python-format
@@ -5388,7 +5388,7 @@ msgstr "%(owner)s / लिस्ट"
 
 #: lists/lists.html
 msgid "Delete this list"
-msgstr "इस सूची को नष्ट"
+msgstr "इस सूची को हटाएँ"
 
 #: lists/lists.html modals/index.js
 msgid "This cannot be undone."
@@ -5484,7 +5484,7 @@ msgstr "लेखक रिकॉर्ड का चयन करें जि�
 
 #: merge/authors.html
 msgid "Press MERGE AUTHORS."
-msgstr "मर्ज लेखकों को दबाएँ।"
+msgstr "«लेखक मर्ज करें» दबाएँ।"
 
 #: merge/authors.html
 msgid "You must select a primary record to point the duplicates toward."
@@ -5544,11 +5544,11 @@ msgstr "आर्घ के साथ!"
 
 #: merge/authors.html
 msgid "That merge didn't work. It's our fault, and we've made a note of it."
-msgstr "यह विलय काम नहीं आया। यह हमारी गलती है, और हमने इसे नोट कर लिया है।"
+msgstr "मर्ज नहीं हो सका। यह हमारी गलती है, और हमने इसे नोट कर लिया है।"
 
 #: merge/works.html
 msgid "Merge Works"
-msgstr "वर्क्स मर्ज करें"
+msgstr "कृतियाँ मर्ज करें"
 
 #: merge_request_table/merge_request_stats.html.jinja
 msgid "All time"
@@ -5739,7 +5739,7 @@ msgstr "Community Reviews"
 
 #: observations/review_component.html
 msgid "No community reviews have been submitted for this work."
-msgstr "इस काम के लिए कोई सामुदायिक समीक्षा सबमिट नहीं की गई है।"
+msgstr "इस कृति के लिए कोई सामुदायिक समीक्षा सबमिट नहीं की गई है।"
 
 #: observations/review_component.html
 msgid "+ Add your community review"
@@ -5819,7 +5819,7 @@ msgstr "यह ग्राफ़ समय के साथ इस प्रक
 
 #: PublishingHistory.html PublishingHistory.html.jinja publishers/view.html.jinja
 msgid "Editions Published"
-msgstr "प्रकाशन प्रकाशित"
+msgstr "प्रकाशित संस्करण"
 
 #: PublishingHistory.html PublishingHistory.html.jinja publishers/view.html.jinja
 msgid "Year of Publication"
@@ -5878,7 +5878,7 @@ msgstr "किताबें संपादित की गईं"
 
 #: recentchanges/index.html recentchanges/index.html.jinja
 msgid "Author Merges"
-msgstr "लेखक मर्ज करता है"
+msgstr "लेखक मर्ज"
 
 #: recentchanges/index.html recentchanges/index.html.jinja
 msgid "Work Merges"
@@ -6160,7 +6160,7 @@ msgstr "व्यक्ति"
 
 #: search/subjects.html.jinja
 msgid "work"
-msgstr "कार्य"
+msgstr "कृति"
 
 #: search/subjects.html.jinja
 msgid "Search Subjects"
@@ -6393,7 +6393,7 @@ msgstr "My Open Library"
 
 #: shell/header.html.jinja
 msgid "Loans, Reading Log, Lists, Stats"
-msgstr "लोन, रीडिंग लॉग, सूचियाँ, आँकड़े"
+msgstr "उधार, रीडिंग लॉग, सूचियाँ, आँकड़े"
 
 #: shell/header.html.jinja
 msgid "My Profile"
@@ -6409,7 +6409,7 @@ msgstr "लॉग आउट करें"
 
 #: shell/header.html.jinja
 msgid "Improve the Catalog"
-msgstr "सूची में सुधार करें"
+msgstr "कैटलॉग को बेहतर बनाएँ"
 
 #: shell/header.html.jinja
 msgid "Recent Community Edits"
@@ -6560,7 +6560,7 @@ msgstr "गिनती उस दिन से शुरू होती है
 
 #: openlibrary/fastapi/readinglog_stats.py stats/readinglog.html.jinja
 msgid "Reading Log Stats"
-msgstr "लॉग आँकड़े पढ़ना"
+msgstr "रीडिंग लॉग के आँकड़े"
 
 #: stats/readinglog.html.jinja
 msgid "Net change by shelf"
@@ -7086,7 +7086,7 @@ msgstr "में प्रकाशित"
 
 #: type/edition/view.html type/work/view.html
 msgid "Volume"
-msgstr "आवाज़ निर्धारक"
+msgstr "खंड"
 
 #: type/edition/view.html type/work/view.html
 msgid "Other Titles"
@@ -7130,7 +7130,7 @@ msgstr "स्रोत रिकॉर्ड"
 
 #: type/edition/view.html type/work/view.html
 msgid "Work Description"
-msgstr "काम का ब्यौरा"
+msgstr "कृति का विवरण"
 
 #: type/edition/view.html type/work/view.html
 msgid "Original languages"
@@ -7272,7 +7272,7 @@ msgstr "ऑनलाइन बुक रीडर में खोलें। �
 
 #: type/list/embed.html
 msgid "Borrow book"
-msgstr "उधार लेने की किताब"
+msgstr "किताब उधार लें"
 
 #: type/list/embed.html
 msgid "Protected DAISY"
@@ -7335,7 +7335,7 @@ msgstr "यह आइटम हटाएँ?"
 #. Label under a list item saying it is a work, meaning a book or other creative work (not one edition of it). Not "job" or "labour".
 #: type/list/view_body.html
 msgid "Work"
-msgstr "कार्य"
+msgstr "कृति"
 
 #: type/list/view_body.html type/work/editions_datatable.html
 msgid "Edition"
@@ -7984,7 +7984,7 @@ msgstr "यह केवल लाइब्रेरियन को दिख�
 
 #: SearchResultsWork.html.jinja
 msgid "Work Title"
-msgstr "कार्य का शीर्षक"
+msgstr "कृति का शीर्षक"
 
 #: SearchResultsWork.html.jinja search-modal/constants.js
 #, python-format
@@ -8437,7 +8437,7 @@ msgstr "टेक्स्ट अंतर दिखाएं"
 
 #: MergeUI.vue
 msgid "The primary record must be a work — editions can be included in a merge, but not chosen as the primary."
-msgstr "प्राथमिक रिकॉर्ड अवश्य एक वर्क होना चाहिए — संस्करणों को मर्ज में शामिल किया जा सकता है, लेकिन उन्हें प्राथमिक के रूप में नहीं चुना जा सकता।"
+msgstr "प्राथमिक रिकॉर्ड कोई कृति ही होनी चाहिए — संस्करणों को मर्ज में शामिल किया जा सकता है, लेकिन उन्हें प्राथमिक के रूप में नहीं चुना जा सकता।"
 
 #: MergeUI.vue
 #, python-format
@@ -14936,7 +14936,7 @@ msgstr "कृपया सुझावों में से एक श्र�
 
 #: edit.js
 msgid "-- Move to a new work"
-msgstr "-- किसी नए काम पर जाएँ"
+msgstr "-- किसी नई कृति में ले जाएँ"
 
 #: edit.js
 msgid "Please choose a book from the suggestions."
@@ -15078,8 +15078,8 @@ msgstr "%(first)s और %(last)s के बीच प्रकाशित।"
 #, python-format
 msgid "%(count)s work excluded due to missing data"
 msgid_plural "%(count)s works excluded due to missing data"
-msgstr[0] "डेटा गायब होने के कारण %(count)s कार्य बाहर रखा गया"
-msgstr[1] "डेटा गायब होने के कारण %(count)s कार्य बाहर रखे गए"
+msgstr[0] "डेटा न होने के कारण %(count)s कृति बाहर रखी गई"
+msgstr[1] "डेटा न होने के कारण %(count)s कृतियाँ बाहर रखी गईं"
 
 #: series-enumerate.js
 #, python-format
@@ -17967,7 +17967,7 @@ msgstr "यह किताब वापस कर दी गई है।"
 #: openlibrary/plugins/upstream/lenny.py
 #, python-format
 msgid "Borrowed from %(library)s. Your loan is due %(due)s."
-msgstr "%(library)s से उधार लिया गया। आपका ऋण %(due)s को देय है।"
+msgstr "%(library)s से उधार लिया गया। आपको यह किताब %(due)s को लौटानी है।"
 
 #: openlibrary/plugins/upstream/lenny.py
 #, python-format
